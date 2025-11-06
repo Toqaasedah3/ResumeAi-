@@ -1,7 +1,7 @@
 # test_llm.py
 import os, requests, json
 
-API_KEY = os.getenv("OPENROUTER_API_KEY") or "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"
+API_KEY = os.getenv("OPENROUTER_API_KEY")
 MODEL = os.getenv("OPENROUTER_MODEL", "meta-llama/llama-3.1-70b-instruct")
 URL   = "https://openrouter.ai/api/v1/chat/completions"
 
@@ -36,3 +36,4 @@ try:
         print("\nNote: content is not strict JSON (parsing failed):", e)
 except Exception as e:
     print("Request failed:", e)
+
